@@ -7,7 +7,7 @@ Chrome Manifest V3 extension for saving a JavaScript snippet, running it in the 
 1. Open `chrome://extensions`.
 2. Turn on **Developer mode**.
 3. Choose **Load unpacked** and select this project folder.
-4. Pin **keep the consol** from the Extensions menu.
+(if needed) 4. Pin **keep the consol** from the Extensions menu.
 
 Open the extension icon, enter JavaScript, then choose **지금 실행**. The code is saved automatically when you run it. **코드 저장** saves it without running. Enable **사이트 이동 시 자동 실행** to run the saved snippet after each HTTP or HTTPS page finishes loading.
 
@@ -25,7 +25,7 @@ JavaScript 스니펫을 저장하고, 현재 페이지에서 실행하며, 필�
 1. `chrome://extensions` 페이지를 엽니다.
 2. **개발자 모드(Developer mode)**를 켭니다.
 3. **압축해제된 확장 프로그램 로드(Load unpacked)**를 클릭하고, 이 프로젝트 폴더를 선택합니다.
-4. 확장 프로그램 메뉴에서 **keep the consol**을 고정(Pin)합니다.
+(필요하다면) 4. 확장 프로그램 메뉴에서 **keep the consol**을 고정(Pin)합니다.
 
 확장 프로그램 아이콘을 클릭하여 JavaScript 코드를 입력한 후, **지금 실행**을 선택하세요. 코드를 실행하면 자동으로 저장됩니다. **코드 저장**을 누르면 실행하지 않고 저장만 할 수 있습니다. **사이트 이동 시 자동 실행**을 활성화하면, HTTP 또는 HTTPS 페이지가 로드될 때마다 저장된 스니펫이 자동으로 실행됩니다.
 
